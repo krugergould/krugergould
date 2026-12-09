@@ -1,37 +1,27 @@
-## Welcome to GitHub Pages
+# Kruger Gould
 
-You can use the [editor on GitHub](https://github.com/krugergould/krugergould/edit/master/README.md) to maintain and preview the content for your website in Markdown files.
+Data, marketing and analytics background, now building small software products on the side: a tamper-evident audit ledger and a golf swing-analysis web app.
 
-Whenever you commit to this repository, GitHub Pages will run [Jekyll](https://jekyllrb.com/) to rebuild the pages in your site, from the content in your Markdown files.
+## What I'm working on
 
-### Markdown
+### Tallyseal (formerly kruger-chain)
+A zero-dependency, tamper-evident audit ledger in Node. Entries are signed, grouped into hash-chained blocks, and anyone holding a trusted checkpoint can detect edited, deleted, reordered or truncated history. It is an audit ledger, not a cryptocurrency.
+Repo: [krugergould/kruger-chain](https://github.com/krugergould/kruger-chain)
 
-Markdown is a lightweight and easy-to-use syntax for styling your writing. It includes conventions for
+### GolfAura.ai
+A golf swing-analysis web app with an AI coach and Stripe-powered Pro subscriptions. The source is a private repository, so the live site is the thing to look at: [golfaura.ai](https://golfaura.ai)
 
-```markdown
-Syntax highlighted code block
+## Older repositories (course work)
 
-# Header 1
-## Header 2
-### Header 3
+These date from 2018 to 2021 and are mostly coursework. They are here as a record of learning, not as polished products.
 
-- Bulleted
-- List
+| Repo | What it is |
+| --- | --- |
+| [RL-Quadcopter-2](https://github.com/krugergould/RL-Quadcopter-2) | Udacity deep reinforcement learning nanodegree starter project (quadcopter simulator). |
+| [sqlicitytables](https://github.com/krugergould/sqlicitytables) | SQL course exercises (create, alter and drop table, exported from phpMyAdmin). |
+| [react_native_project](https://github.com/krugergould/react_native_project) | React Native "Button" component example, from a bootcamp exercise. |
+| [krugergould.github.io](https://github.com/krugergould/krugergould.github.io) | Personal landing page built from the HTML5 UP "Aerial" template. |
 
-1. Numbered
-2. List
+## Contact
 
-**Bold** and _Italic_ and `Code` text
-
-[Link](url) and ![Image](src)
-```
-
-For more details see [GitHub Flavored Markdown](https://guides.github.com/features/mastering-markdown/).
-
-### Jekyll Themes
-
-Your Pages site will use the layout and styles from the Jekyll theme you have selected in your [repository settings](https://github.com/krugergould/krugergould/settings). The name of this theme is saved in the Jekyll `_config.yml` configuration file.
-
-### Support or Contact
-
-Having trouble with Pages? Check out our [documentation](https://help.github.com/categories/github-pages-basics/) or [contact support](https://github.com/contact) and we’ll help you sort it out.
+Personal page: [krugergould.github.io](https://krugergould.github.io)
